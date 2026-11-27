@@ -1,4 +1,9 @@
 
+
+🚀 **Live Demo:** https://amay2205-drone-security-analyst-agent-app-wfodtc.streamlit.app/
+
+💻 **GitHub Repository:** https://github.com/Amay2205/drone-security-analyst-agent
+
 # 🚁 Drone Security Analyst Agent
 
 An AI-powered drone security monitoring prototype that analyzes video footage and simulated telemetry data to generate frame descriptions, searchable security events, alerts, and natural-language summaries.
