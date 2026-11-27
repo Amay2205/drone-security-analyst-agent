@@ -1,0 +1,62 @@
+[
+    {
+        "frame_id": 1,
+        "frame": "frame_0001.jpg",
+        "timestamp": "2026-11-27T00:00:00",
+        "location": "Main Gate",
+        "altitude": 12,
+        "description": "a man riding a motorcycle",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    },
+    {
+        "frame_id": 2,
+        "frame": "frame_0002.jpg",
+        "timestamp": "2026-11-27T00:00:02",
+        "location": "Main Gate",
+        "altitude": 12,
+        "description": "a man riding a motorcycle down a street",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    },
+    {
+        "frame_id": 3,
+        "frame": "frame_0003.jpg",
+        "timestamp": "2026-11-27T00:00:04",
+        "location": "Garage",
+        "altitude": 15,
+        "description": "a man riding a motorcycle down a street",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    },
+    {
+        "frame_id": 4,
+        "frame": "frame_0004.jpg",
+        "timestamp": "2026-11-27T00:00:06",
+        "location": "Garage",
+        "altitude": 15,
+        "description": "a man riding a motorcycle down a street",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    },
+    {
+        "frame_id": 5,
+        "frame": "frame_0005.jpg",
+        "timestamp": "2026-11-27T00:00:08",
+        "location": null,
+        "altitude": null,
+        "description": "a man riding a motorcycle down a street",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    },
+    {
+        "frame_id": 6,
+        "frame": "frame_0006.jpg",
+        "timestamp": "2026-11-27T00:00:10",
+        "location": null,
+        "altitude": null,
+        "description": "a man is walking past a motorcycle",
+        "caption_source": "BLIP",
+        "telemetry_available": true
+    }
+]

@@ -1,0 +1,45 @@
+
+[
+    {
+        "frame_id": 1,
+        "timestamp": "2026-11-27T00:00:00",
+        "location": "Main Gate",
+        "altitude": 12,
+        "battery": 95
+    },
+    {
+        "frame_id": 2,
+        "timestamp": "2026-11-27T00:00:02",
+        "location": "Main Gate",
+        "altitude": 12,
+        "battery": 94
+    },
+    {
+        "frame_id": 3,
+        "timestamp": "2026-11-27T00:00:04",
+        "location": "Garage",
+        "altitude": 15,
+        "battery": 93
+    },
+    {
+        "frame_id": 4,
+        "timestamp": "2026-11-27T00:00:06",
+        "location": "Garage",
+        "altitude": 15,
+        "battery": 92
+    },
+    {
+        "frame_id": 5,
+        "timestamp": "2026-11-27T00:00:08",
+        "location": null,
+        "altitude": null,
+        "battery": null
+    },
+    {
+        "frame_id": 6,
+        "timestamp": "2026-11-27T00:00:10",
+        "location": null,
+        "altitude": null,
+        "battery": null
+    }
+]

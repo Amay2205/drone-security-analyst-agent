@@ -1,0 +1,31 @@
+
+[
+  {
+    "frame_id": 1,
+    "description": "A person standing near the main gate at midnight.",
+    "objects": ["person"],
+    "activity": "standing",
+    "location": "Main Gate"
+  },
+  {
+    "frame_id": 2,
+    "description": "The same person is still standing near the main gate.",
+    "objects": ["person"],
+    "activity": "standing",
+    "location": "Main Gate"
+  },
+  {
+    "frame_id": 3,
+    "description": "A blue Ford F150 pickup truck entering the garage.",
+    "objects": ["vehicle", "truck"],
+    "activity": "entering",
+    "location": "Garage"
+  },
+  {
+    "frame_id": 4,
+    "description": "A blue Ford F150 pickup truck seen again near the garage.",
+    "objects": ["vehicle", "truck"],
+    "activity": "parked",
+    "location": "Garage"
+  }
+]
